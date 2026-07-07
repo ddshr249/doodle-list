@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+  <title>Sticky Notes</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="notes-body">
+
+  <h1 class="main-title">
+    My Sticky Notes 📝
+  </h1>
+
+  <div class="note-input-box">
+
+    <textarea
+      id="noteText"
+      placeholder="Write your note here..."
+    ></textarea>
+
+    <br><br>
+
+    <button onclick="addNote()">
+      Add Note
+    </button>
+
+  </div>
+
+  <div id="notesContainer"></div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
